@@ -1,0 +1,12 @@
+{
+  "format": 2,
+  "projectId": "prj_01M9K5J1MNTR0EB43DWAHCT1M8",
+  "projectName": "文案臣",
+  "version": "v2026.12.12-schema5-full-rebuild",
+  "buildId": "bld_01M9MVS9BG3W9ZFQ6J3DMAFJZ3",
+  "manifest": "m/manifest.json",
+  "manifestHash": "9dd66a9750debce4261b6898bc42769f220ca50e6e356d5da781bd6ebb8e4ca3",
+  "publicKeyFingerprint": "fea3581822e3a0c64308e279b0332166df62a1d547d3812daffd465023f9a5e4",
+  "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA+zQPfwyXemHy1Vkecd6UOCwgjWYgBoN2e6VTJ9FBhNo=\n-----END PUBLIC KEY-----\n",
+  "signature": "4471fa6fa78644c3b84aa81e44b1f50d6c3ce78ad54517e3230b98339b8c38dc1ecb9249f2cde9e1b342171953355d916eeb16d447d52da6b9b80d600a38f709"
+}
