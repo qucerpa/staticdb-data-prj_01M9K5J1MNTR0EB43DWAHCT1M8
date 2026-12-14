@@ -1,7 +1,14 @@
 {
-  "format": 2,
+  "format": 3,
   "projectId": "prj_01M9K5J1MNTR0EB43DWAHCT1M8",
-  "buildId": "bld_01M9Q6WC5MWHWE7QHAZVXKHXRK",
-  "version": "v2026.12.13-signed-bootstrap",
-  "entryHash": "0fde6f246fc029ef1c3ab509edd151c0878270a9773a5d31a82bdb79820bb5e7"
+  "channelId": "production",
+  "sequence": 1,
+  "buildId": "bld_wac_channel_mxnd90gm",
+  "version": "v2026.12.14-channel-migration",
+  "entryHash": "cb14be5e51a78aba50652c9c5aaab5302943d313b2bf88727bbf6345f34625d6",
+  "readerFormat": 1,
+  "publishedAt": "2026-12-14T14:29:55.279Z",
+  "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA+zQPfwyXemHy1Vkecd6UOCwgjWYgBoN2e6VTJ9FBhNo=\n-----END PUBLIC KEY-----\n",
+  "publicKeyFingerprint": "fea3581822e3a0c64308e279b0332166df62a1d547d3812daffd465023f9a5e4",
+  "signature": "1a4e08bb0927e4da6562c9056c264c6f2357e237b6905717950469fe54b4e43bfd2f4063903e2a6bdec6ceb06c379a9dd8d7c327bd87e4073eaa5ec8c3069208"
 }
