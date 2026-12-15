@@ -2,13 +2,13 @@
   "format": 3,
   "projectId": "prj_01M9K5J1MNTR0EB43DWAHCT1M8",
   "channelId": "production",
-  "sequence": 7,
-  "buildId": "bld_01M9X6Y8EB7S9BAP16ZF3VE3WE",
-  "version": "v2026.12.15-5",
-  "entryHash": "ca6b00dd33e2e4119d29ea488f33d039072190e72623af365a01f966a30fc32d",
+  "sequence": 8,
+  "buildId": "bld_01M9XDXBHMTETQMMK2NKRNFKTX",
+  "version": "v2026.12.16-1",
+  "entryHash": "63ca31e7c59737175a5c7972f2530796f3e97be8670db4c24a45c096999ce8bc",
   "readerFormat": 2,
-  "publishedAt": "2026-12-15T16:10:57.283Z",
+  "publishedAt": "2026-12-15T18:13:00.342Z",
   "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA+zQPfwyXemHy1Vkecd6UOCwgjWYgBoN2e6VTJ9FBhNo=\n-----END PUBLIC KEY-----\n",
   "publicKeyFingerprint": "fea3581822e3a0c64308e279b0332166df62a1d547d3812daffd465023f9a5e4",
-  "signature": "65c24ecba0285470d2b08157704b75f83bcd8515a6e356fa6ebf67942ec714a118c74b66f71f46790511bbd814e940d679f1658279371dbb2be446c6b1855604"
+  "signature": "a7d9a7acc783c9d6957d01e0a8abd43fa61c10d7c260c95c8319595b59490433e86b744cd901f9922d22aa981e46502424ad1b74b1b2c18c67964f94aa9af909"
 }
